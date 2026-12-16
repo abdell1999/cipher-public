@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{F as e,J as t,Z as n,a as r}from"#entry";var i={},a={class:`min-h-screen bg-zinc-50 dark:bg-zinc-950 font-sans selection:bg-indigo-200 selection:dark:bg-indigo-900/50 transition-colors duration-300`},o=r(i,[[`render`,function(r,i){return t(),e(`div`,a,[n(r.$slots,`default`)])}]]);export{o as default};

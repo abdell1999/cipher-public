@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{B as e,P as t,Y as n,m as r,pt as i,y as a}from"#entry";import{n as o,r as s,t as c}from"./LiVP_QUQ.js";var l=e({__name:`privacy`,setup(e){return r({title:o(`en`),link:[{rel:`canonical`,href:a().public.pageUrl+`privacy/`}],meta:[{key:`description`,name:`description`,content:c.en.intro},{name:`robots`,content:`noindex, follow`}]}),(e,r)=>(n(),t(s,{lang:`en`,"other-lang":`es`,"other-href":`../privacidad/`,policy:i(c).en},null,8,[`policy`]))}});export{l as default};
